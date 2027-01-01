@@ -1,0 +1,81 @@
+{
+ "owl-meshy": {
+  "file": "owl-meshy.glb",
+  "lite": "owl-meshy-lite.glb",
+  "source": "meshy",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0.8,
+  "eyes": {
+   "x": 0.05236,
+   "y": 0.45859,
+   "z": 0.09479,
+   "r": 0.03315,
+   "out": 0.313,
+   "cx": -0.00005
+  },
+  "parts": {
+   "disc": [
+    0.1021,
+    0.8045,
+    0.191,
+    0.0831,
+    0.3913
+   ],
+   "beak": [
+    0.699,
+    0.73,
+    0.7825,
+    0.0262
+   ],
+   "face": [
+    0.8045,
+    0.2163,
+    -0.061,
+    -3.0982
+   ],
+   "head": [
+    0.7998,
+    0.2138,
+    0.2087
+   ],
+   "boards": 0.1225
+  },
+  "made": "The owl began as a clay picture from Nano Banana Pro inside Meshy, then image to 3D with Meshy 6 Lite."
+ },
+ "goose-meshy": {
+  "file": "goose-meshy.glb",
+  "lite": "goose-meshy-lite.glb",
+  "source": "meshy",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.303,
+  "grain": 0.8,
+  "paint": "goose"
+ },
+ "giraffe-meshy": {
+  "file": "giraffe-meshy.glb",
+  "source": "meshy",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.57,
+  "grain": 0,
+  "lump": 1
+ },
+ "platypus-meshy": {
+  "file": "platypus-meshy.glb",
+  "source": "meshy",
+  "pivot": "neck",
+  "yaw": 0,
+  "height": 0.25,
+  "grain": 0,
+  "lump": 1
+ },
+ "moon-meshy": {
+  "file": "moon-meshy.glb",
+  "lite": "moon-meshy-lite.glb",
+  "source": "meshy",
+  "height": 2,
+  "made": "The moon began as a clay picture from Nano Banana Pro inside Meshy, then image to 3D with Meshy 6 Lite."
+ }
+}
