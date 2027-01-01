@@ -1,0 +1,26 @@
+WIND THE OWL
+Licences and credits of everything on this page
+
+
+3D models generated with Meshy
+  Goose (the bird on the tower), giraffe and platypus (both in "Watch it find her neck" and in the pictures there).
+  Created with Meshy, https://www.meshy.ai
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Changes made here: converted from STL to GLB and reduced to fewer triangles. The goose is painted, and
+  the necks of the goose and the giraffe are found, cut finely and wound, by the code of this page.
+  Moon. First a clay picture from Nano Banana Pro inside Meshy, then image to 3D with Meshy 6 Lite.
+  Created with Meshy, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes made here: converted, fewer triangles, coloured and lit by the code of this page.
+  Owl. The owl began as a clay picture from Nano Banana Pro inside Meshy, then image to 3D with Meshy 6 Lite.
+  Created with Meshy, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes made here: converted, fewer triangles for phones, headsets and slow computers, painted, and her neck is found, cut and wound by the code of this page.
+  Her glass eyes, eyelids and open wings are our own code.
+
+three.js
+  Copyright three.js authors. MIT licence. Full text: three.js.txt in this folder.
+
+Everything else
+  Village, snow, sky, light, eyes, wings, sounds and texts belong to this work, (c) 2026 Ladislav Palocsányi.
+  Code, sounds and texts were written with Claude Code, an AI by Anthropic.
+  No stock media, no recorded sounds, no music, no voices, no fonts from outside.
